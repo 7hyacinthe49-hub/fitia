@@ -1,0 +1,74 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: rgba(22, 32, 88, 0.753);
+}
+.profil {
+    display: grid;
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+    background-color: rgba(22, 32, 88, 0.89);
+    padding: 4vh 4vw;
+}
+.profil h1 {
+    padding-bottom: 2vh;
+}
+.photo {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: grid;
+    justify-self: center;
+    border: solid white 5px;
+}
+.info {
+    color: antiquewhite;
+    padding-top: 4vh;
+}
+.info p {
+    font-size: 1.4rem;
+}
+.contenu {
+    background-color: antiquewhite;
+    font-size: 1.2rem;
+    margin: 2vh 4vw;
+    padding: 3vh 0;
+    border-radius: 20px;
+    line-height: 1.6rem;
+    padding-left: 30vw;
+}
+.contenu h2 {
+    padding-bottom: 2vh;
+    color: rgba(22, 32, 88, 0.993);
+    padding-left: 3vw;
+}
+.contenu h3 {
+    padding-bottom: 1.6vh;
+    text-decoration: underline;
+}
+.competence ul {
+    padding-bottom: 1.5vh;
+}
+.loisir ul {
+    list-style: none;
+}
+.contact ul {
+    list-style: none;
+}
+.icon {
+    width: 15px;
+    height: 15px;
+}
+@media screen and (max-width: 768px){
+    .contenu{
+        padding-left: 10vw;
+        font-size: 1rem;
+    }
+    
+    
+}
